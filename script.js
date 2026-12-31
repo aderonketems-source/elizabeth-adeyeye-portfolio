@@ -86,3 +86,8 @@
     });
   }
 })();
+
+/* active navigation */
+(function(){if(!("IntersectionObserver" in window))return;var links=document.querySelectorAll("#navLinks a");
+var o=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)links.forEach(function(a){a.classList.toggle("on",a.hash==="#"+e.target.id)})})},{rootMargin:"-40% 0px -55% 0px"});
+document.querySelectorAll("main section[id]").forEach(function(s){o.observe(s)})})();
