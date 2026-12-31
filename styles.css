@@ -318,3 +318,25 @@ h1,h2,.concept h3,.service h3{font-family:var(--font-serif);font-weight:600;lett
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 @media(max-width:560px){.hero .hero-stage{height:560px}.portrait figcaption{top:auto;bottom:18px;right:14px;z-index:3;font-size:.72rem}.hero .phone-card{left:0;bottom:0;width:185px;z-index:2}}
 @media(max-width:640px){.portrait figcaption{display:none!important}.hero .phone-card{width:200px}}
+/* Mobile client-ready pass */
+@media(max-width:760px){
+ html,body{overflow-x:hidden} main{padding:.6rem;gap:.8rem}.panel{padding:2.2rem 1.15rem;border-radius:24px;overflow:visible}
+ .nav-wrap{padding:0 .6rem;top:8px}.nav{padding:.55rem}.brand-name{display:block;font-size:.92rem;max-width:150px;line-height:1.15}.brand-mark{width:38px;height:38px}.nav-actions .btn{display:none}
+ h1,.hero h1{font-size:2.35rem;line-height:1.08}h2{font-size:2rem;line-height:1.12}.lead{font-size:1rem}.pill-label{letter-spacing:.1em;font-size:.68rem}
+ .hero{grid-template-columns:minmax(0,1fr);gap:1.6rem;padding-top:2.4rem;padding-bottom:2.4rem;overflow:visible}
+ .hero .hero-stage{height:auto;min-height:0;max-width:100%;display:grid;justify-items:center}
+ .hero .hero-stage>*{position:relative;inset:auto;margin:0}
+ .hero .portrait{width:min(100%,360px);height:440px;right:auto;top:auto;outline-offset:6px}
+ .portrait figcaption{display:block!important;right:14px;bottom:14px;top:auto;z-index:4;background:rgba(10,44,45,.72);padding:.55rem .75rem;border-radius:14px;text-align:right}
+ .hero .phone-card{width:min(92%,300px);left:auto;bottom:auto;margin-top:-34px;transform:none;zoom:1;z-index:5}
+ .hero .browser-card,.hero .toast,.hero .crm-chip,.scroll-cue{display:none!important}
+ .hero-actions{display:grid;grid-template-columns:1fr}.hero-actions .btn{width:100%;white-space:normal;text-align:center}
+ .leak-grid,.bento,.process,.concept-grid,.concept:first-child,.about,.footer-grid{grid-template-columns:minmax(0,1fr)!important}
+ .service.feature{grid-column:auto}.concept:first-child .concept-visual{grid-row:auto;min-height:240px}
+ .concept-visual{height:auto;min-height:230px}.cv-browser{width:100%;transform:none}.cv-phone{position:relative;right:auto;bottom:auto;margin-top:1rem;width:fit-content}
+ .cv-crm{grid-template-columns:1fr}.tools{padding:1.35rem}.tools li{flex-direction:column;gap:.1rem}.tools li span{text-align:left}
+ .book-lane{align-items:stretch}.book-lane .btn{width:100%}.faq-q{padding:1.05rem}.faq-a p{padding:0 1.05rem 1.1rem}
+ .footer{margin:0 .6rem .6rem;padding:2.2rem 1.15rem 1.4rem;border-radius:24px}.footer-bottom{display:grid}
+ img{max-width:100%;height:auto}.portrait img{height:100%}
+}
+@media(max-width:380px){h1,.hero h1{font-size:2.05rem}h2{font-size:1.8rem}.hero .portrait{height:400px}.brand-name{max-width:125px}}
