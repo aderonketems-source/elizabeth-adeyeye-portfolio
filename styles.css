@@ -317,3 +317,4 @@ h1,h2,.concept h3,.service h3{font-family:var(--font-serif);font-weight:600;lett
 .hero .browser-card,.hero .toast{display:none}.hero .phone-card{width:220px}.portrait figcaption{bottom:auto;top:62%}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 @media(max-width:560px){.hero .hero-stage{height:560px}.portrait figcaption{top:auto;bottom:18px;right:14px;z-index:3;font-size:.72rem}.hero .phone-card{left:0;bottom:0;width:185px;z-index:2}}
+@media(max-width:640px){.portrait figcaption{display:none!important}.hero .phone-card{width:200px}}
