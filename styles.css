@@ -345,3 +345,10 @@ h1,h2,.concept h3,.service h3{font-family:var(--font-serif);font-weight:600;lett
 
 .hero{border-radius:32px;padding-left:clamp(1.4rem,5vw,4.2rem);padding-right:clamp(1.4rem,5vw,4.2rem)}
 @media(max-width:760px){.hero{border-radius:24px;padding-left:1.35rem!important;padding-right:1.35rem!important}.nav-actions .btn{display:inline-flex!important;padding:.6rem .9rem;font-size:.85rem}}
+
+/* Service visual + mobile buttons fix 2027-01-01 */
+.site-mini{background:#fff;border-radius:18px;padding:14px;color:#123;box-shadow:0 18px 40px rgba(0,0,0,.18)}
+.site-bar{display:flex;gap:6px;align-items:center;font-size:.78rem;margin-bottom:12px}.site-bar span{width:9px;height:9px;border-radius:50%;background:#C9A227}.site-bar b{margin-left:6px;color:#0F3D3E}
+.site-hero{background:linear-gradient(135deg,#0F3D3E,#1d5a56);color:#F7F2EA;border-radius:14px;padding:16px}.site-hero small{letter-spacing:.12em;color:#C9A227;font-weight:800}.site-hero strong{display:block;font-size:1.35rem;line-height:1.15;margin:.4rem 0}.site-hero p{margin:0 0 .8rem;opacity:.85}.site-hero em{display:inline-block;background:#C9A227;color:#241B04;font-style:normal;font-weight:900;padding:.55rem .9rem;border-radius:999px;font-size:.85rem}
+.site-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:10px}.site-cards span{background:#F7F2EA;border-radius:12px;padding:9px;font-size:.75rem;line-height:1.35}.site-cards b{color:#0F3D3E}
+@media(max-width:760px){.btn{padding:.72rem 1rem!important;font-size:.92rem!important}.hero-actions .btn,.book-lane .btn{width:auto!important;max-width:100%;justify-self:start}.hero-actions{display:flex!important;flex-wrap:wrap;gap:.6rem}.nav-actions .btn{padding:.55rem .8rem!important;font-size:.82rem!important}.site-cards{grid-template-columns:1fr 1fr 1fr}.site-hero strong{font-size:1.15rem}}
