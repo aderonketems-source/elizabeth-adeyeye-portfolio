@@ -277,3 +277,5 @@ main{padding:clamp(.7rem,2.5vw,1.6rem);display:grid;gap:clamp(.9rem,2.5vw,1.6rem
   .reveal,.reveal-hero{opacity:1;transform:none}
   .scroll-cue span{animation:none}
 }
+
+@media(max-width:620px){.hero{padding-left:1.6rem;padding-right:1.6rem}.hero-copy{padding:0 .2rem}}
