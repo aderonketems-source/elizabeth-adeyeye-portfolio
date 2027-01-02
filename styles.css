@@ -278,4 +278,4 @@ main{padding:clamp(.7rem,2.5vw,1.6rem);display:grid;gap:clamp(.9rem,2.5vw,1.6rem
   .scroll-cue span{animation:none}
 }
 
-@media(max-width:620px){.hero{padding-left:1.6rem;padding-right:1.6rem}.hero-copy{padding:0 .2rem}}
+@media(max-width:620px){.hero{padding-left:1.1rem;padding-right:1.1rem}.hero-copy{padding:0}.hero-actions .btn{padding:.85rem 1.2rem;font-size:.95rem}}
