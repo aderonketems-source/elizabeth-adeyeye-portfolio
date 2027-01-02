@@ -19,7 +19,7 @@ No build step is required. No external images are used; mockups are CSS-based so
 - No testimonials are included yet.
 - Concept projects are clearly labelled **“Concept project — not client work”** or demo system.
 - No invented clients, logos, reviews, revenue, booking numbers or results are claimed.
-- Calendly currently points to `https://calendly.com/adeyeyeaderonke50/30min`. Rename/rebrand the Calendly account/event to Elizabeth Adeyeye later, then update links in `index.html`.
+- Calendly currently points to `https://calendly.com/elizabethclinicflow/30min`. Rename/rebrand the Calendly account/event to Elizabeth Adeyeye later, then update links in `index.html`.
 
 ## Push to GitHub
 
